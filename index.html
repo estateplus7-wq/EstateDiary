@@ -1,13 +1,299 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/favicon.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Estate Diary</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estate Diary · The diary and network for real estate agents</title>
+<meta name="description" content="Estate Diary keeps your leads, properties and follow-ups in one private diary, matches clients with properties, and connects you with agents in your city for co-broking. Android, iPhone and web.">
+<meta property="og:title" content="Estate Diary · Never miss a follow-up">
+<meta property="og:description" content="Leads, properties, follow-ups and an agent network for co-broking, in one app.">
+<meta property="og:image" content="https://estatediary.in/img/logo-512.png">
+<meta property="og:url" content="https://estatediary.in/">
+<meta name="theme-color" content="#0f172a">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="img/logo.png" alt="">Estate Diary</a>
+    <nav class="menu" aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#network">Agent network</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-accent" href="https://play.google.com/store/apps/details?id=com.inviteme.estateplus">Get the app</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">For real estate agents</span>
+      <h1>Never miss a follow-up. <em>Close more deals.</em></h1>
+      <p class="lead">Estate Diary keeps every lead, property and site visit in one private diary, tells you who to call today, and connects you with agents in your city to co-broke faster.</p>
+      <div class="ctas">
+        <a class="btn btn-accent" href="https://play.google.com/store/apps/details?id=com.inviteme.estateplus">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.3c-.4.2-.6.6-.6 1.1v17.2c0 .5.2.9.6 1.1L13.3 12 3.6 2.3zm10.7 10.7 2.7 2.7-11.4 6.5 8.7-9.2zm3.9-3.9 3 1.7c.9.5.9 1.8 0 2.3l-3 1.7L15.3 12l2.9-2.9zM5.6 1.8 17 8.3l-2.7 2.7L5.6 1.8z"/></svg>
+          <span class="lines"><small>Get it on</small>Google Play</span>
+        </a>
+        <span class="btn btn-ghost" aria-disabled="true">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.3.8c1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>
+          <span class="lines"><small>Coming soon</small>App Store</span>
+        </span>
+      </div>
+      <p class="note">Free to start · Sign in with your mobile number · English, हिन्दी and العربية</p>
+    </div>
+    <div class="phones" aria-hidden="true">
+      <div class="phone a"><img src="img/today.jpg" alt=""></div>
+      <div class="phone b"><img src="img/network.jpg" alt=""></div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>Private diary, only you see it</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>Works without signal</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>Phone and laptop stay in sync</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>Owner details never shared</span>
+  </div>
+</div>
+
+<section class="block" id="features">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Features</span>
+      <h2>Everything a busy agent juggles, in one place</h2>
+      <p>Built for agents who work from their phone, between site visits, on WhatsApp all day.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg></div>
+        <h3>Today's follow-ups</h3>
+        <p>Open the app and see exactly who to call, which visits are due and which clients have gone quiet.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V5a3 3 0 0 1 3-3z"/><path d="M19 10a7 7 0 0 1-14 0M12 17v4"/></svg></div>
+        <h3>Add a lead in seconds</h3>
+        <p>Speak, type or paste a WhatsApp message. Estate Diary picks out the name, budget, area and BHK for you to check.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg></div>
+        <h3>Your property stock</h3>
+        <p>Photos, price history, owner contact, commission and key access, for every property you handle.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 14l-3 3a3 3 0 0 1-4-4l3-3M14 10l3-3a3 3 0 0 1 4 4l-3 3M8 16l8-8"/></svg></div>
+        <h3>Smart matching</h3>
+        <p>Every lead is matched to properties in your diary and on the network, by budget, BHK and distance, best fits first.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+        <h3>Real maps</h3>
+        <p>Search a building, society or street, or drop a pin, so every property and requirement has an exact location.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg></div>
+        <h3>WhatsApp ready</h3>
+        <p>Follow-up messages are written for you. Share a property with a client in one tap, owner details hidden.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt">
+  <div class="wrap">
+    <div class="row">
+      <div class="shot"><div class="phone"><img src="img/leads.jpg" alt="The Leads screen with buyers and renters, their budgets, areas and follow-up dates"></div></div>
+      <div>
+        <span class="eyebrow">Private diary</span>
+        <h2>Your clients stay yours</h2>
+        <p>Buyers, renters and owners, with every call, note and visit. Your diary is private: no other agent, and no advertiser, can see it.</p>
+        <ul>
+          <li>Follow-up dates and reminders for every lead</li>
+          <li>Pick clients straight from your phonebook</li>
+          <li>Works offline and syncs when you are back in signal</li>
+          <li>Same diary on your phone and laptop, updated live</li>
+        </ul>
+      </div>
+    </div>
+    <div class="row flip" id="network">
+      <div class="shot"><div class="phone"><img src="img/matches.jpg" alt="Matching properties for a buyer, from the agent's diary and from other agents in the city"></div></div>
+      <div>
+        <span class="eyebrow">Agent network</span>
+        <h2>Co-broke with agents in your city</h2>
+        <p>Post a property or a client requirement to agents in your city. When something fits, tap Interested or send an offer, and agree the commission split between you.</p>
+        <ul>
+          <li>See which posts fit your leads, instantly</li>
+          <li>Distress deals and new listings as they are posted</li>
+          <li>Posts expire automatically, so listings stay fresh</li>
+          <li>Your client's name and number are never shared</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">How it works</span>
+      <h2>Up and running in two minutes</h2>
+    </div>
+    <div class="steps">
+      <div class="step card"><h3>Sign in with your number</h3><p>No password. A one-time code, then your name and city.</p></div>
+      <div class="step card"><h3>Add your leads and properties</h3><p>Speak, paste from WhatsApp, or import from your phonebook.</p></div>
+      <div class="step card"><h3>Follow up and close</h3><p>Call today's list, book visits, and find matches across the network.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="privacy">
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <span class="eyebrow">Privacy by design</span>
+        <h2>Your diary is yours. Full stop.</h2>
+        <p>Estate Diary is built so you can trust it with your most valuable asset: your clients. We never sell your data and never use it for ads.</p>
+        <p><a class="btn btn-ghost" href="/privacy.html">Read the privacy policy</a></p>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>Only you</b> can see your leads, owners and notes.</div>
+        <div class="fact"><b>Owner details</b> are never shared with other agents or clients.</div>
+        <div class="fact"><b>Delete everything</b> any time, in the app.</div>
+        <div class="fact">Built for India's <b>DPDP Act</b> and the <b>UAE</b> data law.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="pricing">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Pricing</span>
+      <h2>Start free. Upgrade when you grow.</h2>
+      <p>Your diary is free for as long as you like. Go Pro when your client list and network outgrow it.</p>
+    </div>
+    <div class="region" role="group" aria-label="Show prices for">
+      <button type="button" data-region="in" aria-pressed="true">India (₹)</button>
+      <button type="button" data-region="intl" aria-pressed="false">Outside India ($)</button>
+    </div>
+    <div class="founding" data-only="in"><b>Founding price:</b> agents who join Pro now keep this price for as long as they stay subscribed.</div>
+    <div class="plans">
+      <div class="plan">
+        <h3>Free</h3>
+        <p class="sub">Your diary, every day</p>
+        <div class="price"><b data-in="₹0" data-intl="$0">₹0</b><span>forever</span></div>
+        <ul>
+          <li>Up to 50 clients and 20 properties</li>
+          <li>Follow-ups, reminders and site visits</li>
+          <li>Matching, maps and WhatsApp messages</li>
+          <li>Phone and web, works offline</li>
+          <li>Browse the whole agent network</li>
+          <li>Every month: 3 network posts, 5 "Interested" requests and 10 AI captures</li>
+        </ul>
+        <a class="btn btn-dark" href="https://play.google.com/store/apps/details?id=com.inviteme.estateplus">Start free</a>
+      </div>
+      <div class="plan pro">
+        <span class="tag" data-only="in">Founding price</span>
+        <h3>Pro</h3>
+        <p class="sub">For agents who want to grow</p>
+        <div class="price"><b data-in="₹199" data-intl="$5">₹199</b><span>/ month</span><s data-only="in">₹299</s></div>
+        <p class="yearly" data-in="or ₹1,999 a year (about ₹167 a month)" data-intl="or $49 a year (about $4 a month)">or ₹1,999 a year (about ₹167 a month)</p>
+        <ul>
+          <li>Everything in Free</li>
+          <li>Unlimited clients and properties</li>
+          <li>Unlimited "Interested" requests and offers</li>
+          <li>Unlimited AI capture from voice and WhatsApp</li>
+          <li>Up to 10 network posts every day</li>
+          <li>Invite agents: 1 free month for each who joins and posts</li>
+        </ul>
+        <a class="btn btn-accent" href="https://play.google.com/store/apps/details?id=com.inviteme.estateplus">Get Pro in the app</a>
+      </div>
+    </div>
+    <p class="pricing-note">Outside India, Pro is $5 a month or $49 a year, charged by the store in your local currency. The store shows the final price before you pay. Pro is bought in the app through Google Play or the App Store and works on the website too. Cancel any time.</p>
+  </div>
+</section>
+
+<section class="block" id="faq">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">FAQ</span><h2>Questions agents ask</h2></div>
+    <div class="faq">
+      <details><summary>Is Estate Diary free?</summary><p>Yes. The Free plan is free forever: up to 50 clients and 20 properties, with network posts, interest requests and AI captures that renew every month. Pro removes the limits.</p></details>
+      <details><summary>How do I pay for Pro, and can I cancel?</summary><p>Pro is bought inside the app through Google Play or the App Store, monthly or yearly. It renews until you cancel, which you can do any time in Google Play or the App Store. Your diary stays yours either way.</p></details>
+      <details><summary>What is the founding price?</summary><p>Agents who subscribe while the founding price is offered keep that price for as long as they stay subscribed, even after the regular price applies to new members.</p></details>
+      <details><summary>Can other agents see my clients?</summary><p>No. Your diary is private. Other agents only see what you choose to post to the network, and never your clients' or owners' details.</p></details>
+      <details><summary>Does it work without internet?</summary><p>Yes. Your diary opens and saves without signal, and syncs automatically when you are back online.</p></details>
+      <details><summary>Can I use it on my laptop too?</summary><p>Yes. Sign in with the same mobile number on the website, and your diary stays in sync with your phone.</p></details>
+      <details><summary>Which cities does it work in?</summary><p>Estate Diary works in cities across India and the UAE, with more being added. The agent network shows posts from agents in your city.</p></details>
+      <details><summary>Is it available on iPhone?</summary><p>The iPhone app is coming soon. The Android app is available on Google Play.</p></details>
+      <details><summary>How do I delete my account?</summary><p>In the app: Settings, then Delete my account. See <a href="/delete-account.html">delete your account</a> for details.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="block alt cta">
+  <div class="wrap">
+    <h2>Stop losing deals to forgotten follow-ups</h2>
+    <p>Join the agents who run their day on Estate Diary.</p>
+    <div class="ctas">
+      <a class="btn btn-accent" href="https://play.google.com/store/apps/details?id=com.inviteme.estateplus">Get it on Google Play</a>
+      <a class="btn btn-dark" href="mailto:estateplus7@gmail.com">Contact us</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/"><img src="img/logo.png" alt="">Estate Diary</a>
+        <p>The diary and network for real estate agents.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <a href="#features">Features</a>
+        <a href="#network">Agent network</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="/privacy.html">Privacy policy</a>
+        <a href="/terms.html">Terms of use</a>
+        <a href="/delete-account.html">Delete your account</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="mailto:estateplus7@gmail.com">estateplus7@gmail.com</a>
+        <a href="https://www.instagram.com/estatediaryapp/">Instagram</a>
+        <a href="https://www.facebook.com/estatediary">Facebook</a>
+        <a href="https://linkedin.com/company/estate-diary-app">LinkedIn</a>
+        <a href="https://x.com/EstateDiaryApp">X</a>
+      </div>
+    </div>
+    <div class="base"><span>© 2026 Estate Diary. All rights reserved.</span><span>Made in India</span></div>
+  </div>
+</footer>
+<script>
+// Show rupee prices in India and dollar prices elsewhere; guess from the time zone, let the visitor switch.
+(function () {
+  var tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || '');
+  var guess = /^Asia\/(Kolkata|Calcutta)$/.test(tz) ? 'in' : 'intl';
+  function show(r) {
+    document.querySelectorAll('[data-region]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.region === r)); });
+    document.querySelectorAll('[data-in]').forEach(function (el) { el.textContent = el.dataset[r === 'in' ? 'in' : 'intl']; });
+    document.querySelectorAll('[data-only]').forEach(function (el) { el.style.display = el.dataset.only === r ? '' : 'none'; });
+  }
+  document.querySelectorAll('[data-region]').forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.region); }); });
+  show(guess);
+})();
+</script>
+</body>
 </html>
